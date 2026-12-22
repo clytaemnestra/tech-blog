@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>TIL</title>
+        <description>This blog has moved to https://miabajic.dev/blog/</description>
+        <link>https://miabajic.dev/blog/</link>
+        <atom:link href="https://clytaemnestra.github.io/tech-blog/feed.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title>This blog has moved to miabajic.dev/blog</title>
+            <description>All posts are now at https://miabajic.dev/blog/. Subscribe to the new feed: https://miabajic.dev/blog/feed.xml</description>
+            <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+            <link>https://miabajic.dev/blog/</link>
+            <guid isPermaLink="false">tech-blog-moved-to-miabajic-dev</guid>
+        </item>
+    </channel>
+</rss>
